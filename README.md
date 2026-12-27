@@ -1,5 +1,7 @@
 # h0neyb0t · Raspberry Pi 5 rack case
 
+Case design and print files by **[Chris Russell (@cr00ster)](https://github.com/cr00ster) and the h1ve**.
+
 A 1U slide-out case for the 10-inch Tecmojo SBC shelf. Pull out the faceplate, Pi and adapter together. The steel shelf and rack screws stay in place.
 
 **[View the illustrated guide (PDF)](docs/h0neyb0t-visual-guide.pdf)** · [Download the Bambu Studio project](print/h0neyb0t-Whole-Unit-A1.3mf?raw=true) · [Assembly and hardware](ASSEMBLY.txt) · [STL files](stl/)

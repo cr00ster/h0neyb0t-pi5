@@ -57,7 +57,12 @@ def project(dest,objects,tower=(39,55),title='h0neyb0t'):
     xmlns='xmlns="http://schemas.microsoft.com/3dmanufacturing/core/2015/02"'
     attrs=xmlns+' xmlns:BambuStudio="http://schemas.bambulab.com/package/2021"'
     common='<model unit="millimeter" xml:lang="en-US" '+attrs+'>\n'
-    head=start+common+'<metadata name="Application">BambuStudio-'+APP+'</metadata><metadata name="BambuStudio:3mfVersion">1</metadata><metadata name="Title">'+escape(title)+'</metadata><metadata name="Description">Two-colour PETG. Graphite in slot 1, turquoise in slot 2. Select the real spools before slicing.</metadata><resources>\n'
+    head=(start+common+
+          '<metadata name="Application">BambuStudio-'+APP+'</metadata>'
+          '<metadata name="BambuStudio:3mfVersion">1</metadata>'
+          '<metadata name="Designer">Chris Russell (@cr00ster) and the h1ve</metadata>'
+          '<metadata name="Title">'+escape(title)+'</metadata>'
+          '<metadata name="Description">Two-colour PETG. Graphite in slot 1, turquoise in slot 2. Select the real spools before slicing.</metadata><resources>\n')
     material='<basematerials id="900">'+''.join('<base name="%s" displaycolor="%sFF"/>'%(n,c) for n,c in zip(NAMES_RGB,COLORS))+'</basematerials>\n'
     res=[];build=[]; meshes=[];meta=[];ids=[];assemblies=[]
     idx=0; bounds=[]

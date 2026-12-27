@@ -7,6 +7,7 @@ The numbered files below are individual plates and optional alternatives.
 The combined file already includes 00, 01 and 02.
 
 h0neyb0t    /    Bambu Lab A1    /    Whole-unit slide-out
+Case design and print files by Chris Russell (@cr00ster) and the h1ve
 Tecmojo 1U SBC shelf H, Raspberry Pi 5 and one adapter G
 The face and electronics travel together. Leave the rack screws in place.
 
