@@ -1,0 +1,62 @@
+Open h0neyb0t-Whole-Unit-A1.3mf as a project in Bambu Studio.
+Select a plate, then Slice plate. Nothing needs to be arranged or resized.
+1   Full-width spring fit check
+2   Faceplate with black and turquoise PETG on the first three layers
+3   Black sled and turbine cover
+The numbered files below are individual plates and optional alternatives.
+The combined file already includes 00, 01 and 02.
+
+h0neyb0t    /    Bambu Lab A1    /    Whole-unit slide-out
+Tecmojo 1U SBC shelf H, Raspberry Pi 5 and one adapter G
+The face and electronics travel together. Leave the rack screws in place.
+
+QUICK PRINT
+Open each 3MF as a project in Bambu Studio. Check the A1, 0.4 mm nozzle,
+your actual bed and PETG profiles. Keep 100% scale and the supplied orientations.
+
+00  Shelf fit. Use black PETG. Insert the two chamfered rear corners first,
+    with the broad straight crossbar facing you. The springs should slide with
+    light drag and come back out without snagging on the side vents.
+    This checks side grip only. Stop if the sample binds or slides too loosely.
+01  Front. Slot 1 black, slot 2 turquoise. Use AMS Lite for the inlaid graphic.
+    Artwork faces down and prints in the first 0.60 mm. Keep both parts
+    together. No layer-change pause will produce these same-layer colors.
+    With a single spool use the engraved front STL, rotate 45 degrees on Z,
+    and fill the shallow lettering with a turquoise paint pen after printing.
+02  Black sled and lid. For a turquoise stripe and 5 insert, print 03 INSTEAD
+    of 02. Use a small amount of PETG-compatible adhesive on the badge flange
+    inside the cover and let it cure off the Pi, or leave the 5 open.
+04  Optional insulating spacers for the adapter. Use only the heights needed.
+
+FIT THE EMPTY PARTS FIRST
+The shelf supports the weight. Nothing bolts through the bottom or hooks
+over the rack screws. Target 212 to 216 mm clear inside width, at least
+95 mm unobstructed deck depth and 35 mm height plus air space. Remove loose
+hardware from the path. Face 249 x 43 mm, with its lower edge 1.6 mm below
+the tray surface. Check adjacent panels. The two pads rest between the
+rack screws on the metal ears. Allow screw heads up to 5.8 mm proud of
+the ears. Face projects about 10 mm from the ears, plus cables.
+Align the three tabs on the back of the face over the raised posts at the
+front of the sled. The screw heads face up. Hand-fit 3 x M3 x 10 button
+heads into the printed pilots. The ports face the large opening. Check lid
+fit, full insertion and removal before installing electronics.
+
+ELECTRONICS
+With power disconnected set the selector to PI5. Mate one adapter G to
+USB-C and micro-HDMI 0 together. Check the Pi on the four posts, adapter
+position, cable shells and lid. Mark its two hole centers on the solid
+plastic pad, at least 3 mm inside the edges. Check the gap under the board.
+If holes accept M2.5, remove both boards, then drill the plastic pad ONLY,
+2.2 mm pilot, 4 mm maximum depth. Clean out debris. Refit with insulating
+spacers and two M2.5 screws sized for about 3 mm of thread in the pad.
+Do not force or flex the boards. The actual adapter position and USB-C
+power capability are unverified. Confirm suitability before powering up.
+Use 4 x M2.5 x 6 pan-head screws for the Pi and 4 x M3 x 30 low button
+heads for the cover. Tighten by hand. Leave all vents open.
+
+USE
+Insert rear first, holding the assembly level. Push evenly near both ends.
+Friction holds the unit in a stationary rack. Brace it when unplugging.
+Shut down, unplug everything and pull straight with both hands, supporting
+the sled as it clears. Remove it before transporting the rack.
+Prototype dimensions have not been confirmed on your physical shelf.

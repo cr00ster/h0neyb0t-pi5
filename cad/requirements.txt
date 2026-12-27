@@ -1,0 +1,9 @@
+manifold3d
+numpy
+scipy
+trimesh
+networkx
+rtree
+shapely
+pillow
+fonttools
