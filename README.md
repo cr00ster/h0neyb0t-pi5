@@ -1,12 +1,26 @@
 # h0neyb0t · Raspberry Pi 5 rack case
 
-A 1U slide-out enclosure for the 10-inch Tecmojo SBC shelf. The 249 × 43 mm front, vented lid, Raspberry Pi 5 and port adapter slide out together. Two spring arms grip the sides of the shelf. The rack screws stay in place.
+A 1U slide-out case for the 10-inch Tecmojo SBC shelf. Pull out the faceplate, Pi and adapter together. The steel shelf and rack screws stay in place.
 
-![CAD view of the black enclosure with turquoise bee, turbine vent and front ports](assembly.jpg)
+**[View the illustrated guide (PDF)](docs/h0neyb0t-visual-guide.pdf)** · [Download the Bambu Studio project](print/h0neyb0t-Whole-Unit-A1.3mf?raw=true) · [Assembly and hardware](ASSEMBLY.txt) · [STL files](stl/)
 
-*CAD preview with the optional striped sled. Electronics and shelf hardware are shown for fit.*
+![Black h0neyb0t case with turquoise bee, turbine vents and front ports](docs/images/hero.jpg)
 
-**[Download the three-plate Bambu Studio project](print/h0neyb0t-Whole-Unit-A1.3mf?raw=true)** · [Assembly and hardware](ASSEMBLY.txt) · [STL files](stl/)
+*CAD preview of the slide-out prototype with the [optional turquoise stripe and 5 badge](print/03-Striped-sled-AMS.3mf). The standard third plate prints a black sled and lid.*
+
+## Gallery
+
+**Front panel** — The 249 × 43 mm face has a turbine grille on the left. The opening on the right exposes USB-C, full-size HDMI, Ethernet and four USB-A ports.
+
+![The front panel with its inlaid bee and wordmark opposite the connector opening](assembly.jpg)
+
+**Lid off** — The curved spring arms grip the shelf walls. The Pi sits on the right, next to the Tecmojo adapter. The shelf carries the weight.
+
+![Top view of the sled with both side springs, the port adapter and the Raspberry Pi](docs/images/inside.jpg)
+
+**Exploded view** — Four screws hold the vented lid to the sled. The faceplate attaches from inside, leaving the front clear of fasteners.
+
+![Vented lid lifted above the sled, with the faceplate attached](docs/images/exploded.jpg)
 
 ## Start with the fit check
 
@@ -56,3 +70,11 @@ python combine.py
 The scripts write to `cad/Print/`. The checks cover solid meshes, nominal connector clearance, modeled spring travel and layer continuity. Inspect regenerated files in the slicer after changing dimensions.
 
 The included JetBrains Mono Regular font is distributed under its [SIL Open Font License](cad/JetBrainsMono-OFL.txt).
+
+## Earlier designs
+
+These PDFs show how the mounting system changed. Their templates and fastener lists apply only to those revisions. For the current print files, follow the [slide-out guide](docs/h0neyb0t-visual-guide.pdf).
+
+- [01 · Shelf-mounted case with direct ports](docs/archive/01-direct-ports.pdf)
+- [02 · Fixed mount with front HDMI and USB-C](docs/archive/02-fixed-adapter.pdf)
+- [03 · Removable case with front latches](docs/archive/03-front-latches.pdf)
